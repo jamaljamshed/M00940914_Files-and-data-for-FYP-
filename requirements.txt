@@ -1,0 +1,15 @@
+streamlit
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+transformers
+torch
+lime
+beautifulsoup4
+requests
+tldextract
+lxml
+torch
+transformers
